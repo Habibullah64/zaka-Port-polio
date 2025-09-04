@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <style>
+    /* Floating animation for profile picture */
+    @keyframes float {
+      0% { transform: translateY(0px); }
+      50% { transform: translateY(-12px); }
+      100% { transform: translateY(0px); }
+    }
+    .animate-float {
+      animation: float 4s ease-in-out infinite;
+    }
+     html {
+    scroll-behavior: smooth;
+  }
+  </style>
+</head>
+<body class="bg-gradient-to-r from-indigo-900 via-purple-800 to-pink-700 text-white">
+
+  <!-- Navbar -->
+<header id="navbar" class="fixed w-full py-4 px-8 bg-gradient-to-r from-indigo-900 via-purple-800 to-pink-700 text-white shadow-sm transition-all duration-300 z-50">
+  <nav class="flex justify-between items-center px-6 md:px-20">
+    <h1 class="font-bold text-xl">Zaka Ullah</h1>
+    <div class="hidden md:flex gap-8 font-medium">
+      <a href="#home" class="hover:text-pink-300">Home</a>
+      <a href="#about" class="hover:text-pink-300">About</a>
+      <a href="#skills" class="hover:text-pink-300">Skills</a>
+      <a href="#projects" class="hover:text-pink-300">Projects</a>
+      <a href="#contact" class="hover:text-pink-300">Contact</a>
+    </div>
+    <!-- Mobile Menu Button -->
+    <button id="menu-btn" class="md:hidden focus:outline-none">
+      <svg xmlns="http://www.w3.org/2000/svg" class="h-7 w-7" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+          d="M4 6h16M4 12h16M4 18h16" />
+      </svg>
+    </button>
+  </nav>
+</header>
+  <!-- Mobile Menu -->
+  <div id="menu" class="hidden md:hidden flex flex-col items-center bg-indigo-900 text-white space-y-4 py-6">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- Hero Section -->
+  <section id="home"  class="flex flex-col-reverse md:flex-row items-center justify-between px-6 md:px-20 py-30 gap-12">
+    
+    <!-- Left Content -->
+    <div class="flex-1">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4">Hi, I'm <span class="text-pink-400">Zaka Ullah</span></h2>
+      <h3 class="text-xl md:text-2xl mb-6">Data Analytics Expert & Computer Science Graduate</h3>
+      <p class="mb-6 text-gray-200 leading-relaxed">
+        Passionate about transforming raw data into meaningful insights. Specialized in Python, SQL, Tableau, and Power BI with hands-on experience in data modeling, visualization, and business intelligence.
+      </p>
+
+     <!-- Contact Info -->
+<div class="mb-6 space-y-3 text-gray-300">
+  <p class="flex items-center space-x-2">
+    <i class="fas fa-map-marker-alt text-red-500"></i>
+    <span>Lahore, Pakistan</span>
+  </p>
+  <p class="flex items-center space-x-2">
+    <i class="fas fa-envelope text-blue-400"></i>
+    <span>zakafalak@gmail.com</span>
+  </p>
+  <p class="flex items-center space-x-2">
+    <i class="fas fa-phone-alt text-green-400"></i>
+    <span>+92 317 6109104</span>
+  </p>
+</div>
+      <!-- Buttons -->
+      <div class="flex gap-4 mb-6">
+        <a href="#contact" class="px-6 py-3 bg-white text-indigo-900 rounded-lg font-semibold hover:bg-gray-200">Get In Touch</a>
+        <a href="#projects" class="px-6 py-3 bg-pink-500 text-white rounded-lg font-semibold hover:bg-pink-600">View Projects</a>
+      </div>
+
+      <!-- Social Icons -->
+      <div class="flex gap-4 text-2xl">
+        <a href="http://www.github.com/zakafalak" class="hover:text-pink-400"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/zaka-ullah-779495306" class="hover:text-pink-400"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+
+    <!-- Profile Img-->
+    <div class="flex-1 flex justify-center">
+      <img src="assets/media/zaka-profile img.png" alt="Profile"
+        class="w-64 h-64 md:w-80 md:h-80 rounded-full border-4 border-pink-400 shadow-lg animate-float">
+    </div>
+  </section>
+
+
+<!-- About Sction -->
+<section id="about" class="py-16 px-6 md:px-20 bg-gray-50">
+  <div class="max-w-6xl mx-auto text-center mb-12">
+    <h2 class="text-4xl font-bold text-pink-600 mb-4">About Me</h2>
+    <p class="text-gray-600 max-w-3xl mx-auto">
+      A passionate and driven individual with a background in computer science and data analytics. 
+      Equipped with strong problem-solving abilities and a relentless drive to succeed in 
+      revolutionizing industries through innovative data solutions.
+    </p>
+  </div>
+
+  <!-- Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+    <div class="bg-white rounded-2xl shadow-md p-6 text-center">
+      <i class="fas fa-book text-3xl text-blue-900 mb-4"></i>
+      <h3 class="font-semibold text-blue-900">Education</h3>
+      <p class="text-gray-600 text-sm">
+        Computer Science Graduate with strong foundation in programming and data structures
+      </p>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-md p-6 text-center">
+      <i class="fas fa-database text-3xl text-blue-900 mb-4"></i>
+      <h3 class="font-semibold text-blue-900">Data Expertise</h3>
+      <p class="text-gray-600 text-sm">
+        Specialized in data modeling, ETL processes, and database management systems
+      </p>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-md p-6 text-center">
+      <i class="fas fa-chart-line text-3xl text-blue-900 mb-4"></i>
+      <h3 class="font-semibold text-blue-900">Analytics</h3>
+      <p class="text-gray-600 text-sm">
+        Proven track record in transforming complex data into actionable business insights
+      </p>
+    </div>
+
+    <div class="bg-white rounded-2xl shadow-md p-6 text-center">
+      <i class="fas fa-users text-3xl text-blue-900 mb-4"></i>
+      <h3 class="font-semibold text-blue-900">Communication</h3>
+      <p class="text-gray-600 text-sm">
+        Strong verbal and written communication skills with ability to present technical findings
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="py-16 px-6 md:px-20 bg-gray-50">
+  <div class="max-w-6xl mx-auto bg-white rounded-2xl shadow-md p-8 md:p-12">
+    
+    <h2 class="text-3xl md:text-4xl font-bold text-blue-900 mb-6">Professional Journey</h2>
+    
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+      
+      <!-- Left Side txt-->
+      <div>
+        <p class="text-gray-700 mb-4">
+          My journey in data analytics began during my computer science studies, 
+          where I discovered the power of data-driven decision making. 
+          Since then, I've been dedicated to mastering the tools and techniques 
+          that transform raw data into valuable business insights.
+        </p>
+        <p class="text-gray-700">
+          I specialize in the complete data analytics workflow - from 
+          data extraction and cleaning to advanced visualization and 
+          reporting. My goal is to help organizations make informed 
+          decisions through clear, actionable data insights.
+        </p>
+      </div>
+      
+      <!-- Right Side -->
+      <div class="space-y-6">
+
+        <div class="flex items-start space-x-4">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-gray-100 text-blue-900 text-xl">
+            <i class="fas fa-database"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-blue-900">Data Processing</h3>
+            <p class="text-gray-600 text-sm">ETL pipelines and data transformation</p>
+          </div>
+        </div>
+
+        <div class="flex items-start space-x-4">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-gray-100 text-blue-900 text-xl">
+            <i class="fas fa-chart-pie"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-blue-900">Business Intelligence</h3>
+            <p class="text-gray-600 text-sm">Dashboard creation and reporting</p>
+          </div>
+        </div>
+
+        <div class="flex items-start space-x-4">
+          <div class="w-12 h-12 flex items-center justify-center rounded-full bg-gray-100 text-blue-900 text-xl">
+            <i class="fas fa-book-open"></i>
+          </div>
+          <div>
+            <h3 class="font-semibold text-blue-900">Continuous Learning</h3>
+            <p class="text-gray-600 text-sm">Staying updated with latest tools and trends</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+  <!-- Project Section -->
+ <section id="projects" class="py-16 bg-gray-50">
+     <div class="max-w-7xl mx-auto px-6 text-center">
+    <!-- Section Heading -->
+    <h2 class="text-4xl font-bold text-center text-pink-600 mb-4">Featured Projects</h2>
+    <p class="text-gray-500 text-lg text-center max-w-2xl mx-auto mb-8">
+      A showcase of my data analysis projects demonstrating expertise across different domains,
+      tools, and analytical methodologies.
+    </p>
+
+    <!-- Filter Buttons -->
+    <div class="flex flex-wrap justify-center gap-3 mb-12">
+      <button class="px-4 py-2 text-sm bg-white border rounded-full  text-blue-900">Business Intelligence</button>
+      <button class="px-4 py-2 text-sm bg-white border rounded-full  text-blue-900 ">Data Visualization</button>
+      <button class="px-4 py-2 text-sm bg-white border rounded-full  text-blue-900">Database Analytics</button>
+      <button class="px-4 py-2 text-sm bg-white border rounded-full  text-blue-900">Database Management</button>
+      <button class="px-4 py-2 text-sm bg-white border rounded-full  text-blue-900">HR Analytics</button>
+      <button class="px-4 py-2 text-sm bg-white border rounded-full  text-blue-900">Data Science</button>
+    </div>
+
+    <!-- Projects Grid -->
+    <div class="grid md:grid-cols-2 gap-8">
+      
+      <!-- Project 1 -->
+      <div class="bg-gradient-to-r from-white via-purple-200 to-pink-200 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <span class="text-sm px-3 py-1 bg-pink-100 text-pink-600 rounded-full">Business Intelligence</span>
+        <h3 class="text-lg text-blue-900 font-semibold mt-4">Data Analysis Work With Power BI</h3>
+        <p class="text-gray-600 mt-2">
+          Comprehensive portfolio showcasing work reports and data analysis projects using Power BI.
+        </p>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">Power BI</span>
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">Data Visualization</span>
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">Business Intelligence</span>
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">Dashboard Design</span>
+        </div>
+        <div class="flex items-center gap-3 mt-6">
+          <a href="https://github.com/zakafalak/Data_Analysis_Work-With_Power_BI.git" target="_blank"
+             class="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-lg hover:bg-yellow-200 transition">
+            <i class="fab fa-github"></i> View Code
+          </a>
+          <a href="http://www.github.com/zakafalak" class="bg-blue-900 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Project 2 -->
+      <div class="bg-gradient-to-r from-white via-purple-200 to-pink-200 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <span class="text-sm px-3 py-1 bg-green-100 text-green-600 rounded-full">Data Visualization</span>
+        <h3 class="text-lg text-blue-900 font-semibold mt-4">Data Analysis With Tableau</h3>
+        <p class="text-gray-600 mt-2">
+          Complete workflow demonstration from data modeling, cleaning, and dashboard building with Tableau.
+        </p>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">Tableau</span>
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">ETL</span>
+        </div>
+        <div class="flex items-center gap-3 mt-6">
+          <a href="https://github.com/zakafalak/Data_Analysis_With_Tableau.git" target="_blank"
+             class="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-lg hover:bg-yellow-200 transition">
+            <i class="fab fa-github"></i> View Code
+          </a>
+          <a href="http://www.github.com/zakafalak" class="bg-blue-900 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Project 3 -->
+      <div class="bg-gradient-to-r from-white via-purple-200 to-pink-200 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <span class="text-sm px-3 py-1 bg-yellow-100 text-yellow-600 rounded-full">Database Analytics</span>
+        <h3 class="text-lg text-blue-900 font-semibold mt-4">Retail Analysis With SQL</h3>
+        <p class="text-gray-600 mt-2">
+          Real data analytics project with SQL querying techniques, optimization, and insights extraction.
+        </p>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">SQL</span>
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">Query Optimization</span>
+        </div>
+        <div class="flex items-center gap-3 mt-6">
+          <a href="https://github.com/zakafalak/Retaile-Analysis-With-SQL.git" target="_blank"
+             class="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-lg hover:bg-yellow-200 transition">
+            <i class="fab fa-github"></i> View Code
+          </a>
+          <a href="http://www.github.com/zakafalak" class="bg-blue-900 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Project 4 -->
+      <div class="bg-gradient-to-r from-white via-purple-200 to-pink-200 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <span class="text-sm px-3 py-1 bg-blue-100 text-blue-600 rounded-full">Database Management</span>
+        <h3 class="text-lg text-blue-900 font-semibold mt-4">Library System Management SQL</h3>
+        <p class="text-gray-600 mt-2">
+          Library system with PostgreSQL using stored procedures, triggers, and complex queries.
+        </p>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">PostgreSQL</span>
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">Stored Procedures</span>
+        </div>
+        <div class="flex items-center gap-3 mt-6">
+          <a href="https://github.com/zakafalak/Library-System-Management-SQL.git" target="_blank"
+             class="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-lg hover:bg-yellow-200 transition">
+            <i class="fab fa-github"></i> View Code
+          </a>
+          <a href="http://www.github.com/zakafalak" class="bg-blue-900 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Project 5 -->
+      <div class="bg-gradient-to-r from-white via-purple-200 to-pink-200 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <span class="text-sm px-3 py-1 bg-purple-100 text-purple-600 rounded-full">HR Analytics</span>
+        <h3 class="text-lg text-blue-900 font-semibold mt-4">30k HR Dashboard with Power BI</h3>
+        <p class="text-gray-600 mt-2">
+          HR analytics dashboard analyzing 30,000+ employee records for performance insights.
+        </p>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">HR Analytics</span>
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">KPI Development</span>
+        </div>
+        <div class="flex items-center gap-3 mt-6">
+          <a href="https://github.com/zakafalak/30k-HR-Dashboard-with-Power-Bi.git" target="_blank"
+             class="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-lg hover:bg-yellow-200 transition">
+            <i class="fab fa-github"></i> View Code
+          </a>
+          <a href="http://www.github.com/zakafalak" class="bg-blue-900 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Learn More</a>
+        </div>
+      </div>
+
+      <!-- Project 6 -->
+      <div class="bg-gradient-to-r from-white via-purple-200 to-pink-200 p-6 rounded-2xl shadow-lg hover:shadow-2xl transition">
+        <span class="text-sm px-3 py-1 bg-red-100 text-red-600 rounded-full">Data Science</span>
+        <h3 class="text-lg text-blue-900 font-semibold mt-4">Python EDA Ecommerce Project</h3>
+        <p class="text-gray-600 mt-2">
+          Python-based EDA project on ecommerce platform data from Kaggle.
+        </p>
+        <div class="flex flex-wrap gap-2 mt-3">
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">Python</span>
+          <span class="px-3 py-1 bg-indigo-100 text-indigo-600 text-sm rounded-full">EDA</span>
+        </div>
+        <div class="flex items-center gap-3 mt-6">
+          <a href="https://github.com/zakafalak/Python-EDA-Ecommerce-Projact.git" target="_blank"
+             class="flex items-center gap-2 bg-white text-black px-4 py-2 rounded-lg hover:bg-yellow-200 transition">
+            <i class="fab fa-github"></i> View Code
+          </a>
+          <a href="http://www.github.com/zakafalak" class="bg-blue-900 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition">Learn More</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+          <!-- Skills And Expertise section -->
+<section id="skills" class="py-16 bg-gray-50">
+  <div class="text-center mb-12">
+    <h2 class="text-4xl font-bold text-pink-600">Skills & Expertise</h2>
+    <p class="mt-4 text-lg text-gray-500 max-w-2xl mx-auto">
+      A comprehensive skill set developed through hands-on experience in data analytics, 
+      business intelligence, and database management.
+    </p>
+  </div>
+
+  <div class="grid md:grid-cols-3 gap-8 px-6 md:px-20">
+    <!-- Programming Languages -->
+    <div class="bg-white rounded-2xl shadow-lg p-6">
+      <h3 class="text-xl font-bold text-gray-900 mb-4">Programming Languages</h3>
+      
+      <!-- Python -->
+      <p class="font-semibold">Python <span class="float-right text-blue-900">90%</span></p>
+      <div class="w-full bg-pink-100 rounded-full h-2 mb-3">
+        <div class="bg-indigo-900 h-2 rounded-full" style="width: 90%"></div>
+      </div>
+      <p class="text-sm text-gray-500 mb-4">Data Analysis, EDA, Pandas, NumPy</p>
+
+      <!-- SQL -->
+      <p class="font-semibold">SQL <span class="float-right text-blue-900">85%</span></p>
+      <div class="w-full bg-pink-100 rounded-full h-2 mb-3">
+        <div class="bg-indigo-900 h-2 rounded-full" style="width: 85%"></div>
+      </div>
+      <p class="text-sm text-gray-500 mb-4">PostgreSQL, MySQL, Complex Queries, ETL</p>
+
+      <!-- PLpgSQL -->
+      <p class="font-semibold">PLpgSQL <span class="float-right text-blue-900">75%</span></p>
+      <div class="w-full bg-pink-100 rounded-full h-2 mb-3">
+        <div class="bg-indigo-900 h-2 rounded-full" style="width: 75%"></div>
+      </div>
+      <p class="text-sm text-gray-500">Stored Procedures, Database Functions</p>
+    </div>
+
+    <!-- Data Visualization -->
+    <div class="bg-white rounded-2xl shadow-lg p-6">
+      <h3 class="text-xl font-bold text-gray-900 mb-4">Data Visualization</h3>
+      
+      <!-- Tableau -->
+      <p class="font-semibold">Tableau <span class="float-right text-blue-900">88%</span></p>
+      <div class="w-full bg-pink-100 rounded-full h-2 mb-3">
+        <div class="bg-indigo-900 h-2 rounded-full" style="width: 88%"></div>
+      </div>
+      <p class="text-sm text-gray-500 mb-4">Dashboard Design, Data Modeling</p>
+
+      <!-- Power BI -->
+      <p class="font-semibold">Power BI <span class="float-right text-blue-900">85%</span></p>
+      <div class="w-full bg-pink-100 rounded-full h-2 mb-3">
+        <div class="bg-indigo-900 h-2 rounded-full" style="width: 85%"></div>
+      </div>
+      <p class="text-sm text-gray-500 mb-4">Business Intelligence, Reporting</p>
+
+      <!-- Excel -->
+      <p class="font-semibold">Excel <span class="float-right text-blue-900">80%</span></p>
+      <div class="w-full bg-pink-100 rounded-full h-2 mb-3">
+        <div class="bg-indigo-900 h-2 rounded-full" style="width: 80%"></div>
+      </div>
+      <p class="text-sm text-gray-500">Advanced Analytics, Pivot Tables</p>
+    </div>
+
+    <!-- Data Analytics -->
+    <div class="bg-white rounded-2xl shadow-lg p-6">
+      <h3 class="text-xl font-bold text-gray-900 mb-4">Data Analytics</h3>
+      
+      <!-- EDA -->
+      <p class="font-semibold">Exploratory Data Analysis <span class="float-right text-blue-900">92%</span></p>
+      <div class="w-full bg-pink-100 rounded-full h-2 mb-3">
+        <div class="bg-indigo-900 h-2 rounded-full" style="width: 92%"></div>
+      </div>
+      <p class="text-sm text-gray-500 mb-4">Pattern Recognition, Statistical Analysis</p>
+
+      <!-- Data Modeling -->
+      <p class="font-semibold">Data Modeling <span class="float-right text-blue-900">85%</span></p>
+      <div class="w-full bg-pink-100 rounded-full h-2 mb-3">
+        <div class="bg-indigo-900 h-2 rounded-full" style="width: 85%"></div>
+      </div>
+      <p class="text-sm text-gray-500 mb-4">Dimensional Modeling, Data Warehousing</p>
+
+      <!-- Business Intelligence -->
+      <p class="font-semibold">Business Intelligence <span class="float-right text-blue-900">88%</span></p>
+      <div class="w-full bg-pink-100 rounded-full h-2 mb-3">
+        <div class="bg-indigo-900 h-2 rounded-full" style="width: 88%"></div>
+      </div>
+      <p class="text-sm text-gray-500">KPI Development, Performance Metrics</p>
+    </div>
+  </div>
+</section>
+
+
+ <!-- Contact Section -->
+<section id="contact" class="py-16 bg-gradient-to-r from-purple-800 to-pink-700">
+  <div class="container mx-auto px-6 lg:px-20">
+    <h2 class="text-3xl font-bold text-white text-center mb-4">Get In Touch</h2>
+    <p class="text-gray-200 text-center max-w-2xl mx-auto mb-12">
+      Ready to collaborate on your next data project? Let's discuss how I can help transform your data into actionable insights.
+    </p>
+
+    <div class="grid md:grid-cols-2 gap-10 p-8">
+      
+      <!-- Left Side -->
+      <div class="bg-purple-900 bg-opacity-80 p-8 rounded-xl text-white shadow-lg">
+        <h3 class="text-xl font-semibold mb-4">Let's Start a Conversation</h3>
+        <p class="mb-6 text-gray-300">
+          I'm always interested in discussing new opportunities, challenging projects, and innovative data solutions. Whether you're looking for a data analyst, need help with a specific project, or want to explore collaboration possibilities, feel free to reach out.
+        </p>
+
+        <!-- Contact Info -->
+        <div class="space-y-4 mb-6">
+          <p class="flex items-center space-x-3">
+            <i class="fas fa-envelope text-xl"></i>
+            <span><strong>Email:</strong> zakafalak@gmail.com</span>
+          </p>                               
+          <p class="flex items-center space-x-3">
+            <i class="fas fa-phone text-xl"></i>
+            <span><strong>Phone:</strong> +92 317 6109104</span>
+          </p>
+          <p class="flex items-center space-x-3">
+            <i class="fas fa-map-marker-alt text-xl"></i>
+            <span><strong>Location:</strong> Lahore, Pakistan</span>
+          </p>
+        </div>
+
+        <!-- Social Icons -->
+        <div class="border-t border-gray-500 pt-4">
+          <p class="mb-3">Follow me on social media</p>
+          <div class="flex space-x-4">
+            <a href="http://www.github.com/zakafalak" target="_blank" class="bg-white text-gray-900 p-3 rounded-full hover:bg-gray-200">
+              <i class="fab fa-github text-2xl"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/zaka-ullah-779495306" target="_blank" class="bg-white text-blue-600 p-3 rounded-full hover:bg-gray-200">
+              <i class="fab fa-linkedin-in text-2xl"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Side Form -->
+      <div class="bg-white p-8 rounded-xl shadow-lg">
+        <h3 class="text-xl font-semibold mb-6">Send Me a Message</h3>
+        <form action="https://formsubmit.co/hu0000032@gmail.com" method="POST" class="space-y-4">
+          <div class="grid grid-cols-2 gap-4">
+            <input type="text" placeholder="John Doe" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 text-purple-900">
+            <input type="email" placeholder="john@example.com" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 text-purple-900">
+          </div>
+          <input type="text" placeholder="Data Analytics Consultation" class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 text-purple-900">
+          <textarea rows="4" placeholder="Tell me about your project or how I can help you..." class="w-full p-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-purple-600 text-purple-900"></textarea>
+          <button type="submit" class="w-full bg-indigo-900 text-white py-3 rounded-lg hover:bg-indigo-800 transition">
+            <i class="fas fa-paper-plane mr-2"></i> Send Message
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- Top Bton -->
+<a href="#home" 
+   id="scrollTopBtn"
+   class="fixed right-6 bottom-6 w-12 h-12 hidden items-center justify-center bg-white hover:bg-pink-700 text-black text-xl rounded-full shadow-lg transition-all duration-300">
+   <i class="fa-solid fa-arrow-up fa-beat-fade"></i>
+</a>
+
+<!-- Font Awesome CDN -->
+<script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+
+
+<!-- Font Awesome for GitHub Icon -->
+<script src="https://kit.fontawesome.com/your-kit-id.js" crossorigin="anonymous"></script>
+
+
+
+
+  <!-- Font Awesome for icons -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <!-- Mobile menu toggle script -->
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const menu = document.getElementById("menu");
+
+    menuBtn.addEventListener("click", () => {
+      menu.classList.toggle("hidden");
+    });
+  </script>
+  <!-- navbar  -->
+<script>
+  const navbar = document.getElementById('navbar');
+
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 50) { 
+      navbar.classList.add('bg-gray-100', 'text-blue-900', 'shadow-lg');
+      navbar.classList.remove(
+        'bg-gradient-to-r',
+        'from-indigo-900',
+        'via-purple-800',
+        'to-pink-700',
+        'text-white'
+      );
+    } else {
+      navbar.classList.add(
+        'bg-gradient-to-r',
+        'from-indigo-900',
+        'via-purple-800',
+        'to-pink-700',
+        'text-white'
+      );
+      navbar.classList.remove('bg-gray-100', 'text-blue-900', 'shadow-lg');
+    }
+  });
+</script>
+
+<script>
+    const scrollBtn = document.getElementById("scrollTopBtn");
+  window.addEventListener("scroll", () => {
+    if (window.scrollY > 200) { 
+      scrollBtn.classList.remove("hidden");
+      scrollBtn.classList.add("flex");
+    } else {
+      scrollBtn.classList.add("hidden");
+      scrollBtn.classList.remove("flex");
+    }
+  });
+</script>
+
+
+  
+</body>
+</html>
